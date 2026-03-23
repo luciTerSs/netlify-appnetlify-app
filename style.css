@@ -1,6 +1,98 @@
-.container{
-    margin-left: auto;
-    margin-right: auto;
-    width: 400px;
+/* --- CÀI ĐẶT CHUNG --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Dùng font chữ mới mượt mà hơn */
+}
+
+/* Nền toàn bộ trang web */
+body {
+    /* Tạo màu nền gradient chuyển từ xám nhạt sang xanh nhạt */
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); 
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; /* Căn giữa theo chiều ngang */
+    align-items: center;     /* Căn giữa theo chiều dọc */
+    color: #333;
+}
+
+/* --- THẺ CHỨA NỘI DUNG (CARD) --- */
+.profile-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px; /* Bo tròn các góc */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Hiệu ứng đổ bóng nổi 3D */
     text-align: center;
+    max-width: 600px;
+    width: 90%; /* Responsive: tự thu nhỏ nếu màn hình điện thoại */
+}
+
+/* --- TÙY CHỈNH CHỮ --- */
+.welcome-text {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 35px;
+    color: #2c3e50;
+}
+
+/* Class đổi màu đỏ hiện đại hơn */
+.highlight {
+    color: #e63946; 
+}
+
+/* --- BỐ CỤC PHẦN ẢNH VÀ THÔNG TIN --- */
+.profile-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px; /* Khoảng cách giữa ảnh và thông tin */
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+/* Khung tròn chứa ảnh đại diện */
+.avatar-placeholder {
+    width: 130px;
+    height: 130px;
+    background-color: #f8f9fa;
+    border: 3px dashed #ced4da; /* Viền nét đứt */
+    border-radius: 50%; /* Tạo hình tròn hoàn hảo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #adb5bd;
+    font-size: 14px;
+    transition: all 0.3s ease; /* Hiệu ứng chuyển động mượt */
+}
+
+/* Hiệu ứng khi di chuột vào khung ảnh */
+.avatar-placeholder:hover {
+    border-color: #e63946;
+    background-color: #ffe6e6;
+    transform: scale(1.05); /* Phóng to nhẹ */
+}
+
+/* Phần chữ thông tin cá nhân */
+.profile-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.personal-info {
+    list-style: none; /* Bỏ dấu chấm tròn mặc định của danh sách */
+    line-height: 1.8;
+}
+
+.personal-info li {
+    font-size: 16px;
+    color: #555;
+}
+
+/* Dấu chấm trang trí dưới cùng */
+.divider {
+    color: #ccc;
+    font-size: 24px;
+    letter-spacing: 20px; /* Khoảng cách giữa các dấu chấm */
+    margin-right: -20px; /* Bù trừ khoảng cách để căn giữa hoàn toàn */
 }
